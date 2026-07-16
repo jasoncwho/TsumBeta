@@ -1,0 +1,42 @@
+{
+  "tsums":[ 
+  {
+      "name": "yellow",
+      "operations": ["generate_mask", "apply_opening", "fill_contours", "find_centers"],
+      "center_threshold": 0.6,
+      "masks": [
+        { "name": "face", "min": [15, 50, 100], "max": [35, 255, 255] }
+      ]
+  },
+  {"name": "blue",
+  "operations": ["generate_mask","fill_contours", "find_centers"],
+  "center_threshold": 0.8,
+  "masks": [
+      { "name": "face", "min": [124, 0, 0], "max": [147, 255, 255] }
+    ]
+  },
+  {"name": "purple",
+  "operations": ["generate_mask","fill_contours", "find_centers"],
+  "center_threshold": 0.8,
+  "masks": [
+      { "name": "body", "min": [61, 0, 210], "max": [103, 221, 255] }
+    ]
+  },
+  {
+      "name": "green",
+      "operations": ["generate_mask", "apply_opening", "fill_contours", "find_centers"],
+      "center_threshold": 0.6,
+      "masks": [
+        { "name": "body", "min": [35, 40, 80], "max": [85, 200, 255] }
+      ]
+  },
+  {
+      "name": "pink",
+      "operations": ["generate_mask", "apply_opening", "fill_contours", "find_centers"],
+      "center_threshold": 0.6,
+      "masks": [
+        { "name": "body", "min": [140, 30, 100], "max": [180, 200, 255] }
+      ]
+  }
+]
+}
